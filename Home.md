@@ -21,7 +21,7 @@ OSRMT gives you the power to manage all steps involved in specifying a software 
 **Who can use OSMRT?**
 OSMRT can be used by 
 1.	Single user using their work station 
-2.	A group of users independently working, but willing to share a common database
+2.	A group of users working independently, but willing to share a common database
 3.	A corporation or organization with multiple users including multi location users.
 
 ##  **Supported Operating Systems**## 
