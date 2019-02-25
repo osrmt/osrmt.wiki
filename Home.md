@@ -5,10 +5,9 @@
 Open Source Requirements Management Tool (OSRMT) is a configurable, free open source solution for defining and managing software requirements. It gives you an easy-to-install and easy-to-use solution to document all aspects of software development life cycle (SDLC).
 
 _A problem clearly stated is a problem half solved._
-_- Dorothea Brande_
+_-Dorothea Brande_
 
-_Every hour spent understanding the requirements better saves a week of implementation._
-_- unknown_
+_Every hour spent understanding the requirements better saves a week of implementation.-unknown_
 
 **OSRMT Features**
 OSRMT gives you the power to manage all steps involved in specifying a software solution including:
