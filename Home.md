@@ -2,7 +2,7 @@
 
 
 **OSRMT**
-Open Source Requirements Management Tool (OSRMT) is a highly configurable, free open source solution for defining and managing software requirements. It gives you an easy-to-install and easy-to-use solution to document all aspects of software development life cycle (SDLC).
+Open Source Requirements Management Tool (OSRMT) is a configurable, free open source solution for defining and managing software requirements. It gives you an easy-to-install and easy-to-use solution to document all aspects of software development life cycle (SDLC).
 
 **Functionality and features of OSRMT**
 OSRMT gives you the power to manage all steps involved in developing a software solution including:
@@ -23,16 +23,16 @@ OSMRT can be used by
      OSRMT is supported on Linux, Mac OS and Windows operating systems
 
 ##  **Supported Databases**## 
-     The following databases are supported
+     OSRMT supports the following databases
      MS Access, MySQL, Oracle Express, PostgreSQL
 
 # **Support** 
-Since OSRMT is open source, all necessary documentation and source code are available on-line at https://github.com/osrmt/osrmt
+Since OSRMT is open source, all documentation and source code are available on-line at https://github.com/osrmt/osrmt
 There is a strong community available on-line to help each other at all times. You can also write to us at osrmt2019@gmail.com
 Regular bug fixes and product enhancements are released by dedicated volunteers in the community."
 
 # ****Cost****
-OSRMT license is absolutely free and can be used or distributed absolutely at no cost. The only cost you will incur is the hardware that will be required to run it. 
+OSRMT license is absolutely free and can be used or distributed at no cost. The only cost you will incur is the hardware that will be required to run it. 
 
 
 
